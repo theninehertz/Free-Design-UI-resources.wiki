@@ -1,3 +1,3 @@
-Free PSD of Android material design with a great set of editable Ui elements. Download it right now and feel free to use it in any project. [http://theninehertz.com/android-material-design-ui-kit-download-free-psd](http://theninehertz.com/android-material-design-ui-kit-download-free-psd)
+Free PSD of Android material design with a great set of editable Ui elements. All the UI elements are well organized and structured in such a way that can be edited with a little knowledge of Photoshop. The PSD is crafted by , a mobile app development company. Download it right now and feel free to use it in any project. 
 
 ![material design psd](http://theninehertz.com/uploads/2015/07/Android-Material-Design-UI-Kit-Download-Free-PSD.jpg)
